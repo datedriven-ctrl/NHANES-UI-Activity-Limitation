@@ -1,0 +1,12 @@
+﻿numpy
+pandas
+scipy
+scikit-learn
+xgboost
+lightgbm
+catboost
+shap
+matplotlib
+joblib
+openpyxl
+python-docx
